@@ -41,3 +41,30 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+
+# Android
+*.hprof
+local.properties
+
+# IDE (uncomment if you prefer not to commit)
+# .idea/
+# .vscode/
